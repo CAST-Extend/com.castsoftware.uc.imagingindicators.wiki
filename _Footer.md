@@ -5,8 +5,8 @@ Please consider all necessary steps to validate and to test the Extension in you
 
 # **Table of content**
 
-* [Introduction](https://github.com/CAST-Extend/com.castsoftware.uc.imagingindicators/wiki#introduction)
-* [In what situation should you install this extension?](https://github.com/CAST-Extend/com.castsoftware.uc.imagingindicators/wiki#situation)
+* [Introduction](#introduction)
+* [In what situation should you install this extension?](#In what situation should you install this extension?)
 * [AIP Console compatibility](https://github.com/CAST-Extend/com.castsoftware.uc.imagingindicators/wiki#Console)
 * [Supported DBMS servers](https://github.com/CAST-Extend/com.castsoftware.uc.imagingindicators/wiki#SupportedDBMS)
 * [Configuration instructions](https://github.com/CAST-Extend/com.castsoftware.uc.imagingindicators/wiki#Configuration)
