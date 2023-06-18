@@ -6,17 +6,17 @@ Please consider all necessary steps to validate and to test the Extension in you
 # **Table of content**
 
 * [Introduction](#introduction)
-* [In what situation should you install this extension?](#In-what-situation-should-you-install-this-extension?)
-* [AIP Console compatibility](https://github.com/CAST-Extend/com.castsoftware.uc.imagingindicators/wiki#Console)
-* [Supported DBMS servers](https://github.com/CAST-Extend/com.castsoftware.uc.imagingindicators/wiki#SupportedDBMS)
-* [Configuration instructions](https://github.com/CAST-Extend/com.castsoftware.uc.imagingindicators/wiki#Configuration)
-* [Operation instructions](https://github.com/CAST-Extend/com.castsoftware.uc.imagingindicators/wiki#Operation)
-* [Analysis processing](https://github.com/CAST-Extend/com.castsoftware.uc.imagingindicators/wiki#Analysis)
-* [Checks to be performed upon analysis](https://github.com/CAST-Extend/com.castsoftware.uc.imagingindicators/wiki#Checks)
-* [What results can you expect?](https://github.com/CAST-Extend/com.castsoftware.uc.imagingindicators/wiki#expect)
-* [Known issues](https://github.com/CAST-Extend/com.castsoftware.uc.imagingindicators/wiki#KnownIssues)
-* [Limitations and potential enhancements](https://github.com/CAST-Extend/com.castsoftware.uc.imagingindicators/wiki#Limitations)
-* [Release Notes](https://github.com/CAST-Extend/com.castsoftware.uc.imagingindicators/wiki#RN)
+* [In what situation should you install this extension?](#In-what-situation-should-you-install-this-extension)
+* [AIP Console compatibility](#AIP-Console-compatibility)
+* [Supported DBMS servers](#Supported-DBMS-servers)
+* [Configuration instructions](#Download-installation-and-configuration-instructions)
+* [Operation instructions](#Operation-instructions)
+* [Analysis processing](#Analysis-processing)
+* [Checks to be performed upon analysis](#Checks-to-be-performed-upon-analysis)
+* [What results can you expect?](#What-results-can-you-expect)
+* [Known issues](#Known-issues)
+* [Limitations and potential enhancements](#Limitations-and-potential-enhancements)
+* [Release Notes](#Release-Notes)
 
 ## Introduction
 In order to ensure the quality of the data produced by CAST Analysis, we are collecting a set of indicators that can help determine if the data is suitable for use with the Imaging product.
