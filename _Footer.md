@@ -114,13 +114,14 @@ None
 - Initial publication
 
 ### Version 1.0.2
-**1.	Application Name:** Extension was not capturing the app name, which is fixed.
-**2.	Artifact Coverage Query:** The query was not applied correctly; it was returning count. Fixed the same now its returning % value. Changed the datatype of this column to Varchar.
-**3.	No of Complete transactions:** Changed the column name to No of complex transactions and changed the query, as applied one was not correct.
-**4.	Ratio of non-empty transactions:** The query was returning ratio of empty transaction; Correction has been made to get the ration of non-empty transactions.
-**5.	Extension Installed:** Added version number in the extensions applied.
-**6.	Technical Code review:** The query applied was wrong, corrected the same.
-**7.	Program in Transaction:** Deleted the column as the query applied was same as Class Coverage ratio.
-**8.	Batch file:** A batch file has been added to run the extension offline.
-**9.	Excel Output:** Added capability to generate an excel file having Imaging Indicator Data.
+1. **Application Name**: Extension was not capturing the app name, which is fixed.
+1. **Artifact Coverage Query**: The query was not applied correctly; it was returning count. Fixed the same now its returning % value. Changed the datatype of this column to Varchar.
+1. **No of Complete transactions**: Changed the column name to No of complex transactions and changed the query, as applied one was not correct.
+1. **Ratio of non-empty transactions**: The query was returning ratio of empty transaction; Correction has been made to get the ration of non-empty transactions.
+1. **Extension Installed:** Added version number in the extensions applied.
+1. **Technical Code review**: The query applied was wrong, corrected the same.
+1. **Program in Transaction**: Deleted the column as the query applied was same as Class Coverage ratio.
+1. **Batch file**: A batch file has been added to run the extension offline.
+1. **Excel Output**: Added capability to generate an excel file having Imaging Indicator Data.
+
 
