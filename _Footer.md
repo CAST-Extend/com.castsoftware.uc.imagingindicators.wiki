@@ -110,5 +110,10 @@ None
 None
 
 ## Release Notes
-Version 1.0.0
-Initial publication
+### Version 1.0.1
+- Initial publication
+
+### Version 1.0.2
+- Enhancement  if any
+- Fix1 is any
+- Fix2 is any
