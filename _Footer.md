@@ -115,5 +115,5 @@ None
 
 ### Version 1.0.2
 - Enhancement  if any
-- Fix1 is any
-- Fix2 is any
+- Fix1 if any
+- Fix2 if any
