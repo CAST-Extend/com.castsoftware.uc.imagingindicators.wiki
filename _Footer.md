@@ -124,4 +124,11 @@ None
 1. **Batch file**: A batch file has been added to run the extension offline.
 1. **Excel Output**: Added capability to generate an excel file having Imaging Indicator Data.
 
+### Version 1.0.3
+1. **Ratio of non-empty transactions**: The query was returning ratio of empty transaction as None. Because of this extension was failing to generate the CSV file through Batch mode execution; This has been fixed.
+1. **TFP DFP Ratio**: The value for this entry was inserting as NULL, which is fixed.
+1. **Artifact Coverage Ratio**: Duplicate % being added for the value of "artifact coverage ratio", This has been fixed.
+1. **AEFP AETP Ratio**: Query was running on local schema instead of central schema, This has been fixed.
+
+
 
