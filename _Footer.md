@@ -130,5 +130,8 @@ None
 1. **Artifact Coverage Ratio**: Duplicate % being added for the value of "artifact coverage ratio", This has been fixed.
 1. **AEFP AETP Ratio**: Query was running on local schema instead of central schema, This has been fixed.
 
+### Version 1.0.4
+1. All the data will be inserted into img_indicators_central table of central VM - tooling3 when we are running this extension through AIP console as well as batch tool(In batch tool central VM details are parametrized).
+
 
 
